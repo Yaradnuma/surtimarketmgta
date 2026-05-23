@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket - Catálogo de Productos al Mayor y Detal</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Catálogo mayorista de Surtimarket C.A. Compra víveres, licores y farmacia con doble bloque de precio al detal y precio al mayor con entrega en la Isla de Margarita.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (CABECERA PRINCIPAL) -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logotipo Circular SM -->
+            <a href="index.html" class="logo-container">
+                <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="logo-circle" style="object-fit: cover;">
+                <div class="brand-name">SURTI<span>MARKET</span></div>
+            </a>
+            
+            <!-- Barra de Búsqueda Gigante -->
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" class="search-input" id="global-search" placeholder="¿Qué estás buscando hoy en la Isla?">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <!-- Menú de Navegación Limpio -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="catalogo.html" class="nav-link active">Productos</a></li>
+                    <li><a href="nosotros-contacto.html" class="nav-link">Ubicación</a></li>
+                    <li><a href="nosotros-contacto.html#contacto" class="nav-link">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Iconos Interactivos -->
+            <div class="header-actions">
+                <button class="action-btn action-btn-profile" title="Perfil de Usuario">
+                    <i class="far fa-user-circle"></i>
+                </button>
+                <a href="carrito.html" class="action-btn" title="Carrito de Compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="floating-cart-counter">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" title="Menú de Navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. TITULO DE LA SECCION -->
+    <div class="catalog-header">
+        <div class="container">
+            <h1 class="catalog-title">Nuestro Catálogo Comercial</h1>
+            <p style="color: var(--accent); font-weight: 700; font-size: 1.1rem;">Ahorra en grande con precios al mayor a partir de pocas unidades</p>
+        </div>
+    </div>
+
+    <!-- 3. NAVEGACIÓN POR PESTAÑAS SUPERIORES (CATEGORÍAS RÁPIDAS) -->
+    <div class="catalog-tabs-container">
+        <div class="container">
+            <ul class="catalog-tabs">
+                <li>
+                    <button class="tab-btn active" data-category="licores" id="tab-licores">
+                        <i class="fas fa-wine-bottle"></i> Licores
+                    </button>
+                </li>
+                <li>
+                    <button class="tab-btn" data-category="viveres" id="tab-viveres">
+                        <i class="fas fa-utensils"></i> Víveres
+                    </button>
+                </li>
+                <li>
+                    <button class="tab-btn" data-category="farmacia" id="tab-farmacia">
+                        <i class="fas fa-pills"></i> Farmacia
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 4. GRILLA DE PRODUCTOS DINÁMICA -->
+    <section class="catalog-section">
+        <div class="container">
+            <div class="product-grid" id="catalog-product-grid">
+                <!-- Se inyecta dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER (PIE DE PÁGINA) Y REDES -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="footer-logo-circle" style="object-fit: cover;">
+                        <div class="brand-name" style="color: var(--text-light)">SURTI<span style="color: var(--accent)">MARKET</span></div>
+                    </a>
+                    <p class="footer-desc">Distribuidor líder de víveres, licores importados y farmacia en toda la región insular de Nueva Esparta, atendiendo a minoristas y familias.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/582954168974" target="_blank" class="social-icon-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Licores Premium</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=licores">Vodkas Especiales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Whisky Escocés</a></li>
+                        <li><a href="catalogo.html?cat=licores">Rones Nacionales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Cervezas Importadas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Víveres Básicos</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=viveres">Harinas de Maíz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Pastas y Arroz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Aceites Vegetales</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Enlatados y Salsas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Farmacia y Salud</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=farmacia">Analgésicos Comunes</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Suministros Médicos</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Alcohol Antiséptico</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Cuidado de Heridas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surtimarket C.A. RIF: J-40987654-3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="nosotros-contacto.html#contacto">Soporte</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 6. BOTONES FLOTANTES FIJOS -->
+    <div class="floating-widgets floating-instagram">
+        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="floating-btn btn-ig" title="Ir a Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <div class="floating-widgets floating-whatsapp">
+        <a href="https://wa.me/582954168974" target="_blank" class="floating-btn btn-wa" title="Soporte por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Central Logic & Database -->
+    <script src="app.js"></script>
+
+    <!-- Catalog Page Specific Interaction -->
+    <script>
+        let currentTab = 'licores';
+        let currentSearchQuery = '';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Leer parámetros de la URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const catParam = urlParams.get('cat');
+            const searchParam = urlParams.get('search');
+            
+            if (catParam && ['licores', 'viveres', 'farmacia'].includes(catParam)) {
+                currentTab = catParam;
+            }
+            
+            if (searchParam) {
+                currentSearchQuery = searchParam.toLowerCase();
+                const globalSearchField = document.getElementById('global-search');
+                if (globalSearchField) globalSearchField.value = searchParam;
+            }
+            
+            // 2. Vincular pestañas
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => {
+                // Sincronizar estado visual inicial
+                if (tab.dataset.category === currentTab) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+                
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    currentTab = tab.dataset.category;
+                    renderProducts();
+                });
+            });
+            
+            // 3. Vincular buscador de la página en tiempo real
+            const searchField = document.getElementById('global-search');
+            if (searchField) {
+                searchField.addEventListener('input', (e) => {
+                    currentSearchQuery = e.target.value.toLowerCase().trim();
+                    renderProducts();
+                });
+            }
+            
+            // 4. Mobile Navigation Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            if (mobileBtn && navMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '90px';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.backgroundColor = 'var(--primary-dark)';
+                        navMenu.style.padding = '2rem';
+                        navMenu.style.gap = '1.5rem';
+                        navMenu.style.borderBottom = '3px solid var(--accent)';
+                    }
+                });
+            }
+
+            // 5. Renderizado Inicial
+            renderProducts();
+        });
+
+        // Renderizar productos en la grilla filtrados
+        function renderProducts() {
+            const grid = document.getElementById('catalog-product-grid');
+            if (!grid) return;
+            
+            grid.innerHTML = '';
+            
+            // Filtrar productos
+            const filteredProducts = PRODUCT_DATABASE.filter(product => {
+                const matchesCategory = product.category === currentTab;
+                const matchesSearch = product.name.toLowerCase().includes(currentSearchQuery);
+                
+                // Si hay una búsqueda de texto global, ignoramos la pestaña para que el usuario encuentre su artículo en todo el catálogo
+                if (currentSearchQuery !== '') {
+                    return matchesSearch;
+                }
+                
+                return matchesCategory;
+            });
+            
+            if (filteredProducts.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; color: var(--text-muted);">
+                        <i class="fas fa-box-open" style="font-size: 4rem; color: rgba(0,0,0,0.1); margin-bottom: 1.5rem;"></i>
+                        <h3 style="font-weight: 800; color: var(--primary-dark);">No se encontraron productos</h3>
+                        <p>Intenta con otra búsqueda o selecciona una de las pestañas superiores.</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            filteredProducts.forEach(product => {
+                const card = document.createElement('div');
+                card.className = `product-card product-card-${product.category}`;
+                card.innerHTML = `
+                    <span class="product-badge">${product.category}</span>
+                    <div class="product-img-wrapper">
+                        <img src="${product.image}" alt="${product.name}" class="product-img">
+                    </div>
+                    <h3 class="product-name" title="${product.name}">${product.name}</h3>
+                    
+                    <div class="price-block">
+                        <div class="price-retail">Precio al Detal: <strong>$${product.retailPrice.toFixed(2)}</strong></div>
+                        <div class="price-wholesale">
+                            Precio al Mayor: <span>$${product.wholesalePrice.toFixed(2)}</span>
+                            <small style="display:block; font-size:0.75rem; color:var(--text-muted); font-weight:normal;">
+                                (A partir de ${product.wholesaleQty} ${product.unit}s)
+                            </small>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn qty-minus" onclick="adjustProductQty(this, -1)"><i class="fas fa-minus"></i></button>
+                            <input type="number" class="qty-input" value="1" min="1" max="99" onchange="validateQtyInput(this)">
+                            <button class="qty-btn qty-plus" onclick="adjustProductQty(this, 1)"><i class="fas fa-plus"></i></button>
+                        </div>
+                        
+                        <button class="btn btn-primary" onclick="addProductToOrder('${product.id}', this)" style="width:100%;">
+                            <i class="fas fa-shopping-basket"></i> Añadir al Pedido
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Ajustar cantidad de piezas en la tarjeta
+        function adjustProductQty(button, change) {
+            const input = button.parentNode.querySelector('.qty-input');
+            let currentVal = parseInt(input.value) || 1;
+            currentVal += change;
+            if (currentVal < 1) currentVal = 1;
+            input.value = currentVal;
+        }
+
+        // Validar que la cantidad ingresada sea válida
+        function validateQtyInput(input) {
+            let val = parseInt(input.value) || 1;
+            if (val < 1) val = 1;
+            input.value = val;
+        }
+
+        // Agregar al pedido y refrescar la cabecera
+        function addProductToOrder(productId, button) {
+            const card = button.closest('.product-card');
+            const qtyInput = card.querySelector('.qty-input');
+            const qty = parseInt(qtyInput.value) || 1;
+            
+            addToCart(productId, qty);
+            
+            // Resetear cantidad a 1
+            qtyInput.value = 1;
+        }
+    </script>
+</body>
+</html>

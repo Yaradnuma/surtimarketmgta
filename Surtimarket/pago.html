@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket - Registro de Pago y Confirmación</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Registra tu pago en Surtimarket C.A. Carga tu comprobante de Pago Móvil o Zelle y confirma tu orden vía WhatsApp para despacho rápido en Margarita.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (CABECERA PRINCIPAL) -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logotipo Circular SM -->
+            <a href="index.html" class="logo-container">
+                <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="logo-circle" style="object-fit: cover;">
+                <div class="brand-name">SURTI<span>MARKET</span></div>
+            </a>
+            
+            <!-- Barra de Búsqueda Gigante -->
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" class="search-input" id="global-search" placeholder="¿Qué estás buscando hoy en la Isla?">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <!-- Menú de Navegación Limpio -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="catalogo.html" class="nav-link">Productos</a></li>
+                    <li><a href="nosotros-contacto.html" class="nav-link">Ubicación</a></li>
+                    <li><a href="nosotros-contacto.html#contacto" class="nav-link">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Iconos Interactivos -->
+            <div class="header-actions">
+                <button class="action-btn action-btn-profile" title="Perfil de Usuario">
+                    <i class="far fa-user-circle"></i>
+                </button>
+                <a href="carrito.html" class="action-btn" title="Carrito de Compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="floating-cart-counter">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" title="Menú de Navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. TITULO DE LA SECCION -->
+    <div class="catalog-header">
+        <div class="container">
+            <h1 class="catalog-title"><i class="fas fa-receipt" style="color: var(--accent);"></i> Registrar Pago de Orden</h1>
+            <p style="color: var(--text-light); font-weight: 500;">Completa los datos bancarios y adjunta tu comprobante para verificar tu despacho</p>
+        </div>
+    </div>
+
+    <!-- 3. LAYOUT DE PAGO A DOS COLUMNAS -->
+    <div class="container">
+        <div class="payment-layout">
+            <!-- Columna Izquierda: Instrucciones y Datos Bancarios -->
+            <div class="payment-instructions">
+                <h3 class="cart-title" style="margin-bottom: 1rem;">Cuentas de Pago Autorizadas</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">Realiza tu transferencia o pago móvil por el total exacto de tu pedido y guarda la captura de pantalla del comprobante.</p>
+                
+                <div class="bank-cards-grid">
+                    <!-- Opción 1: Pago Móvil -->
+                    <div class="bank-card">
+                        <h4 class="bank-card-title"><i class="fas fa-mobile-alt" style="color: var(--primary);"></i> PAGO MÓVIL (Bs.)</h4>
+                        <ul class="bank-details">
+                            <li>Banco: <strong>Mercantil (0105)</strong></li>
+                            <li>Teléfono: <strong>0414-123-4567</strong></li>
+                            <li>RIF: <strong>J-40987654-3</strong></li>
+                            <li>Razón Social: <strong>Surtimarket C.A.</strong></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Opción 2: Zelle -->
+                    <div class="bank-card bank-card-zelle">
+                        <h4 class="bank-card-title" style="color: #7414ca;"><i class="fas fa-wallet"></i> TRANSFERENCIA ZELLE ($)</h4>
+                        <ul class="bank-details">
+                            <li>Correo Electrónico: <strong>pagos@surtimarket.com</strong></li>
+                            <li>A Nombre de: <strong>Surtimarket LLC</strong></li>
+                            <li style="margin-top: 0.4rem; color: #7414ca; font-size: 0.8rem; font-weight: 700;">* Por favor indicar número de orden o nombre de cliente en la nota de Zelle.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Opción 3: Efectivo -->
+                    <div class="bank-card" style="border-color: var(--success); background-color: rgba(37, 211, 102, 0.05);">
+                        <h4 class="bank-card-title" style="color: var(--success-dark);"><i class="fas fa-hand-holding-dollar"></i> PAGO EN EFECTIVO</h4>
+                        <ul class="bank-details">
+                            <li>Aplica para: <strong>Modo Pick-up o Modo Delivery en Divisas ($)</strong></li>
+                            <li>Condición: <strong>Por favor indicar denominación exacta en las notas para preparar el cambio.</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Columna Derecha: Formulario de Carga de Pago -->
+            <div class="payment-instructions">
+                <h3 class="cart-title">Detalles del Comprobante</h3>
+                <form id="payment-submit-form" onsubmit="processOrderDispatch(event)" class="checkout-form">
+                    
+                    <!-- Total a Pagar Referencial -->
+                    <div style="background-color: var(--primary-dark); color: var(--text-light); padding: 1.5rem; border-radius: var(--radius-md); text-align: center; margin-bottom: 1.5rem;">
+                        <span style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); font-weight: 700;">Total General a Registrar</span>
+                        <h2 style="font-size: 2.2rem; font-weight: 900; margin-top: 0.2rem;" id="payment-total-usd">$0.00</h2>
+                        <p style="font-size: 1.1rem; color: rgba(255,255,255,0.8); font-weight: 600;" id="payment-total-ves">0.00 Bs.</p>
+                        <small style="display:block; font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 0.5rem;" id="payment-exchange-info">Tasa del día: 0.00 Bs/$</small>
+                    </div>
+                    
+                    <!-- Método de Pago Seleccionado -->
+                    <div class="form-group">
+                        <label for="payment-method">Método de Pago Utilizado *</label>
+                        <select id="payment-method" class="form-control" onchange="toggleReferenceField()" required>
+                            <option value="" disabled selected>-- Selecciona el método --</option>
+                            <option value="pago_movil">Pago Móvil Mercantil (Bs.)</option>
+                            <option value="zelle">Zelle ($ USD)</option>
+                            <option value="transferencia">Transferencia Nacional (Bs.)</option>
+                            <option value="efectivo">Efectivo / Divisas ($ USD)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Número de Referencia (Oculto para efectivo) -->
+                    <div class="form-group" id="group-reference">
+                        <label for="payment-ref">Número de Referencia de Transacción *</label>
+                        <input type="text" id="payment-ref" class="form-control" placeholder="Ej. Últimos 6 o 8 dígitos de la referencia bancaria" required>
+                    </div>
+                    
+                    <!-- Carga del Comprobante (Drag & Drop) -->
+                    <div class="form-group" id="group-file-upload">
+                        <label>Cargar Captura de Comprobante *</label>
+                        <div class="upload-container" id="drop-zone">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <h4 class="upload-text">Arrastra y suelta tu comprobante aquí</h4>
+                            <p class="upload-hint">o haz clic para explorar tus archivos (JPG, PNG de max. 5MB)</p>
+                            <input type="file" id="receipt-file" class="file-input" accept="image/*" required onchange="handleFileSelect(event)">
+                        </div>
+                        
+                        <!-- Previsualización de la Imagen Cargada -->
+                        <div class="preview-container" id="upload-preview">
+                            <img src="" id="preview-img-element" class="preview-img" alt="Vista previa">
+                            <div class="preview-info">
+                                <p class="preview-name" id="preview-file-name">comprobante.png</p>
+                                <p class="preview-size" id="preview-file-size">1.2 MB</p>
+                            </div>
+                            <button type="button" class="preview-remove" onclick="removeUploadedFile()" title="Quitar archivo">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Botón de Envío Gigante Verde WhatsApp -->
+                    <button type="submit" class="btn btn-wa btn-lg" style="width: 100%; padding: 1.1rem; font-size:1.1rem; box-shadow: 0 4px 15px rgba(37,211,102,0.3);">
+                        <i class="fab fa-whatsapp" style="font-size: 1.3rem;"></i> Confirmar Pago y Enviar por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. MODAL DE CONFIRMACIÓN Y DESPACHO -->
+    <div class="modal-overlay" id="payment-success-modal">
+        <div class="modal-card" style="text-align: center;">
+            <i class="fas fa-check-circle" style="font-size: 4.5rem; color: var(--success); margin-bottom: 1.5rem; display: block;"></i>
+            <h3 class="modal-title">¡Información del Pedido Compilada!</h3>
+            <p style="color: var(--text-muted); font-size: 1.05rem; margin-bottom: 1.5rem;">Hemos estructurado el desglose completo de tu compra, tus datos de despacho y la información bancaria.</p>
+            
+            <div style="background-color: var(--accent-light); padding: 1.2rem; border-radius: var(--radius-md); text-align: left; border-left: 4px solid var(--accent); margin-bottom: 2rem;">
+                <strong style="color: var(--primary-dark); display: block; margin-bottom: 0.5rem; font-size: 0.95rem;">⚠️ Instrucción Importante:</strong>
+                <p style="font-size: 0.9rem; color: var(--text-dark); line-height: 1.4;">Te redirigiremos a WhatsApp para enviar los detalles bancarios. **Adjunta la captura de tu comprobante** (que acabas de cargar en esta ventana) en la conversación de WhatsApp para que nuestros operadores aprueben tu despacho al instante.</p>
+            </div>
+            
+            <button class="btn btn-wa btn-lg" id="modal-whatsapp-trigger" style="width: 100%;">
+                <i class="fab fa-whatsapp"></i> Continuar e Ir a WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- 5. FOOTER (PIE DE PÁGINA) Y REDES -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="footer-logo-circle" style="object-fit: cover;">
+                        <div class="brand-name" style="color: var(--text-light)">SURTI<span style="color: var(--accent)">MARKET</span></div>
+                    </a>
+                    <p class="footer-desc">Distribuidor líder de víveres, licores importados y farmacia en toda la región insular de Nueva Esparta, atendiendo a minoristas y familias.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/582954168974" target="_blank" class="social-icon-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Licores Premium</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=licores">Vodkas Especiales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Whisky Escocés</a></li>
+                        <li><a href="catalogo.html?cat=licores">Rones Nacionales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Cervezas Importadas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Víveres Básicos</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=viveres">Harinas de Maíz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Pastas y Arroz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Aceites Vegetales</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Enlatados y Salsas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Farmacia y Salud</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=farmacia">Analgésicos Comunes</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Suministros Médicos</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Alcohol Antiséptico</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Cuidado de Heridas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surtimarket C.A. RIF: J-40987654-3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="nosotros-contacto.html#contacto">Soporte</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 6. BOTONES FLOTANTES FIJOS -->
+    <div class="floating-widgets floating-instagram">
+        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="floating-btn btn-ig" title="Ir a Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <div class="floating-widgets floating-whatsapp">
+        <a href="https://wa.me/582954168974" target="_blank" class="floating-btn btn-wa" title="Soporte por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Central Script -->
+    <script src="app.js"></script>
+
+    <!-- Payment Page Specific Interaction -->
+    <script>
+        let compiledWhatsAppText = "";
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const totals = getCartTotals();
+            
+            // Si el carrito está vacío, redirigir a catalogo
+            if (totals.items.length === 0) {
+                window.location.href = 'catalogo.html';
+                return;
+            }
+            
+            // Cargar importes financieros
+            document.getElementById('payment-total-usd').textContent = `$${totals.total.toFixed(2)}`;
+            document.getElementById('payment-total-ves').textContent = `${totals.totalVES.toLocaleString('es-VE', {minimumFractionDigits: 2, maximumFractionDigits: 2})} Bs.`;
+            document.getElementById('payment-exchange-info').textContent = `Tasa oficial del día: ${TASA_DEL_DIA.toFixed(2)} Bs/$`;
+            
+            // Drag and Drop drag events setup
+            setupDragAndDrop();
+            
+            // Mobile navigation toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            if (mobileBtn && navMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '90px';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.backgroundColor = 'var(--primary-dark)';
+                        navMenu.style.padding = '2rem';
+                        navMenu.style.gap = '1.5rem';
+                        navMenu.style.borderBottom = '3px solid var(--accent)';
+                    }
+                });
+            }
+        });
+
+        // Ocultar / Mostrar campo de referencia según el tipo de pago
+        function toggleReferenceField() {
+            const method = document.getElementById('payment-method').value;
+            const groupRef = document.getElementById('group-reference');
+            const inputRef = document.getElementById('payment-ref');
+            const fileContainer = document.getElementById('group-file-upload');
+            const fileInput = document.getElementById('receipt-file');
+            
+            if (method === 'efectivo') {
+                if (groupRef) groupRef.style.display = 'none';
+                if (inputRef) inputRef.required = false;
+                if (fileContainer) fileContainer.style.display = 'none';
+                if (fileInput) fileInput.required = false;
+            } else {
+                if (groupRef) groupRef.style.display = 'flex';
+                if (inputRef) inputRef.required = true;
+                if (fileContainer) fileContainer.style.display = 'flex';
+                if (fileInput) {
+                    // Si ya hay un archivo subido, no forzamos el required
+                    const preview = document.getElementById('upload-preview');
+                    fileInput.required = (preview.style.display !== 'flex');
+                }
+            }
+        }
+
+        // Configuración Drag and Drop para carga de archivos
+        function setupDragAndDrop() {
+            const dropZone = document.getElementById('drop-zone');
+            
+            if (!dropZone) return;
+            
+            ['dragenter', 'dragover'].forEach(eventName => {
+                dropZone.addEventListener(eventName, (e) => {
+                    e.preventDefault();
+                    dropZone.style.borderColor = 'var(--primary-light)';
+                    dropZone.style.backgroundColor = 'rgba(30, 92, 209, 0.05)';
+                }, false);
+            });
+            
+            ['dragleave', 'drop'].forEach(eventName => {
+                dropZone.addEventListener(eventName, (e) => {
+                    e.preventDefault();
+                    dropZone.style.borderColor = 'var(--border-color)';
+                    dropZone.style.backgroundColor = 'var(--bg-main)';
+                }, false);
+            });
+            
+            dropZone.addEventListener('drop', (e) => {
+                const dt = e.dataTransfer;
+                const files = dt.files;
+                if (files.length) {
+                    const fileInput = document.getElementById('receipt-file');
+                    fileInput.files = files;
+                    // Disparar previsualización
+                    processFilePreview(files[0]);
+                }
+            }, false);
+        }
+
+        // Procesar selección de archivo tradicional
+        function handleFileSelect(event) {
+            const files = event.target.files;
+            if (files.length) {
+                processFilePreview(files[0]);
+            }
+        }
+
+        // Generar vista previa interactiva del comprobante
+        function processFilePreview(file) {
+            const preview = document.getElementById('upload-preview');
+            const previewImg = document.getElementById('preview-img-element');
+            const fileName = document.getElementById('preview-file-name');
+            const fileSize = document.getElementById('preview-file-size');
+            const dropZone = document.getElementById('drop-zone');
+            const fileInput = document.getElementById('receipt-file');
+            
+            if (!preview || !previewImg || !file) return;
+            
+            // Validar que sea una imagen
+            if (!file.type.startsWith('image/')) {
+                showFloatingAlert('Solo se permiten imágenes (PNG, JPG).');
+                fileInput.value = '';
+                return;
+            }
+            
+            // Validar tamaño (máx 5MB)
+            if (file.size > 5 * 1024 * 1024) {
+                showFloatingAlert('El archivo es demasiado grande (máx 5MB).');
+                fileInput.value = '';
+                return;
+            }
+            
+            fileName.textContent = file.name;
+            fileSize.textContent = (file.size / (1024 * 1024)).toFixed(2) + ' MB';
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                previewImg.src = e.target.result;
+                preview.style.display = 'flex';
+                dropZone.style.display = 'none';
+                fileInput.required = false; // Ya no se necesita obligatorio porque está en memoria
+            }
+            reader.readAsDataURL(file);
+        }
+
+        // Quitar comprobante cargado
+        function removeUploadedFile() {
+            const preview = document.getElementById('upload-preview');
+            const dropZone = document.getElementById('drop-zone');
+            const fileInput = document.getElementById('receipt-file');
+            
+            if (fileInput) fileInput.value = '';
+            if (preview) preview.style.display = 'none';
+            if (dropZone) dropZone.style.display = 'block';
+            
+            const method = document.getElementById('payment-method').value;
+            if (fileInput) fileInput.required = (method !== 'efectivo');
+        }
+
+        // Procesar confirmación final
+        function processOrderDispatch(event) {
+            event.preventDefault();
+            
+            const totals = getCartTotals();
+            const billing = getBillingData();
+            const method = document.getElementById('payment-method').value;
+            const ref = method !== 'efectivo' ? document.getElementById('payment-ref').value.trim() : 'N/A (Efectivo)';
+            
+            // Traducir nombre de método de pago
+            let methodLabel = "";
+            switch (method) {
+                case 'pago_movil': methodLabel = "Pago Móvil Mercantil (Bs.)"; break;
+                case 'zelle': methodLabel = "Zelle ($ USD)"; break;
+                case 'transferencia': methodLabel = "Transferencia Mercantil (Bs.)"; break;
+                case 'efectivo': methodLabel = "Efectivo / Divisas ($)"; break;
+            }
+            
+            const mode = getModality();
+            const modeLabel = mode === 'delivery' ? "Modo Delivery 🚚" : "Modo Pick-up 🏪";
+            
+            // Construir Mensaje de WhatsApp estructurado y profesional
+            let text = `📦 *NUEVO PEDIDO - SURTIMARKET* 📦\n\n`;
+            text += `*DATOS DEL CLIENTE:*\n`;
+            text += `• *Cliente:* ${billing.name}\n`;
+            text += `• *RIF/Cédula:* ${billing.rif}\n`;
+            text += `• *Teléfono:* ${billing.phone}\n`;
+            text += `• *Modalidad:* ${modeLabel}\n`;
+            if (mode === 'delivery') {
+                text += `• *Dirección de Entrega:* ${billing.address}\n`;
+            } else {
+                text += `• *Hora Estimada de Retiro:* ${billing.pickupTime}\n`;
+            }
+            text += `\n*DESGLOSE DEL PEDIDO:*\n`;
+            
+            totals.items.forEach(item => {
+                const rateLabel = item.isWholesale ? "Al Mayor" : "Al Detal";
+                text += `- *${item.product.name}* (x${item.quantity} ${item.product.unit}s)\n`;
+                text += `  Precio U.: $${item.unitPrice.toFixed(2)} (${rateLabel}) | Subtotal: $${item.subtotal.toFixed(2)}\n`;
+            });
+            
+            text += `\n*RESUMEN FINANCIERO:*\n`;
+            text += `• Subtotal Neto: $${totals.subtotal.toFixed(2)}\n`;
+            if (totals.savings > 0) {
+                text += `• Ahorro Aplicado: -$${totals.savings.toFixed(2)} 🎉\n`;
+            }
+            text += `• Costo Envío: $${totals.shipping.toFixed(2)}\n`;
+            text += `• *TOTAL GENERAL:* *$${totals.total.toFixed(2)}*\n`;
+            text += `• *Monto en Bolívares:* *${totals.totalVES.toLocaleString('es-VE', {minimumFractionDigits: 2, maximumFractionDigits: 2})} Bs.*\n`;
+            text += `  (Tasa de Referencia: ${TASA_DEL_DIA.toFixed(2)} Bs/$)\n`;
+            
+            text += `\n*DETALLES DEL PAGO:*\n`;
+            text += `• *Método:* ${methodLabel}\n`;
+            text += `• *Referencia:* ${ref}\n`;
+            if (method !== 'efectivo') {
+                text += `• *Captura de Comprobante:* Adjunta a continuación 📎\n`;
+            }
+            text += `\n_Muchas gracias por tu compra en Surtimarket C.A. Margarita. ¡Operación pendiente de aprobación!_`;
+            
+            compiledWhatsAppText = encodeURIComponent(text);
+            
+            // Abrir el modal de confirmación indicando el paso a seguir
+            const modal = document.getElementById('payment-success-modal');
+            if (modal) {
+                modal.style.display = 'flex';
+                
+                // Vincular acción de llamada a WhatsApp
+                const waTrigger = document.getElementById('modal-whatsapp-trigger');
+                waTrigger.onclick = function() {
+                    // Vaciar carrito antes de ir a WhatsApp para dar flujo por terminado
+                    clearCart();
+                    
+                    const waPhone = "582954168974"; // Número de Surtimarket Margarita
+                    const waUrl = `https://api.whatsapp.com/send?phone=${waPhone}&text=${compiledWhatsAppText}`;
+                    window.open(waUrl, '_blank');
+                    
+                    // Cerrar modal y redirigir a inicio
+                    modal.style.display = 'none';
+                    window.location.href = 'index.html';
+                };
+            }
+        }
+    </script>
+</body>
+</html>

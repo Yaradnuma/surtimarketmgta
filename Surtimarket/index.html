@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket - Distribuidora Mayorista y Detal en Margarita</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Surtimarket C.A. es tu distribuidor aliado de víveres, licores y productos de farmacia en la Isla de Margarita, Nueva Esparta. Ventas al mayor y al detal con los mejores precios.">
+    <meta name="keywords" content="surtimarket, distribuidora margarita, licores al mayor, viveres margarita, farmacia margarita, porlamar, venezuela">
+    
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (CABECERA PRINCIPAL) -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logotipo Circular SM -->
+            <a href="index.html" class="logo-container" id="header-logo-link">
+                <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="logo-circle" style="object-fit: cover;">
+                <div class="brand-name">SURTI<span>MARKET</span></div>
+            </a>
+            
+            <!-- Barra de Búsqueda Gigante -->
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" class="search-input" id="global-search" placeholder="¿Qué estás buscando hoy en la Isla?">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <!-- Menú de Navegación Limpio -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="catalogo.html" class="nav-link">Productos</a></li>
+                    <li><a href="nosotros-contacto.html" class="nav-link">Ubicación</a></li>
+                    <li><a href="nosotros-contacto.html#contacto" class="nav-link">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Iconos Interactivos -->
+            <div class="header-actions">
+                <!-- Perfil de Usuario -->
+                <button class="action-btn action-btn-profile" id="btn-user-profile" title="Perfil de Usuario">
+                    <i class="far fa-user-circle"></i>
+                </button>
+                <!-- Carrito de Compras Dinámico con Contador Flotante -->
+                <a href="carrito.html" class="action-btn" id="btn-shopping-cart" title="Carrito de Compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="floating-cart-counter">0</span>
+                </a>
+            </div>
+            
+            <!-- Menú Hamburguesa para Móviles -->
+            <button class="menu-toggle" id="mobile-menu-btn" title="Menú de Navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. SECCIÓN HERO (BANNER DE BIENVENIDA PREMIUM) -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-card">
+                <div class="hero-bg"></div>
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <span class="hero-badge">Precios de Distribuidor</span>
+                        <h1 class="hero-title">Surtimarket: Distribuidor de <span>Víveres y Licores</span> en la Isla de Margarita</h1>
+                        <p class="hero-subtitle">Llevamos la mejor calidad y precios competitivos a más de 300 negocios locales y hogares de la región de Nueva Esparta.</p>
+                        <a href="catalogo.html" class="btn btn-accent btn-lg" id="hero-cta-btn">
+                            <i class="fas fa-store"></i> Ver Catálogo Completo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE BANNERS DE PATROCINADORES (CARRUSEL INTERACTIVO) -->
+    <section class="promos-section">
+        <div class="container" style="position: relative;">
+            <div class="carousel-wrapper">
+                <!-- Flecha Anterior -->
+                <button class="carousel-nav-btn prev-btn" id="promo-prev-btn" title="Anterior"><i class="fas fa-chevron-left"></i></button>
+                
+                <div class="carousel-viewport">
+                    <div class="carousel-track" id="promo-carousel-track">
+                        <!-- Slide 1: Licores -->
+                        <div class="promo-card promo-card-licores" onclick="window.location.href='catalogo.html?cat=licores'">
+                            <div class="promo-bg"></div>
+                            <div class="promo-overlay">
+                                <span class="promo-tag">Exclusividad</span>
+                                <h3 class="promo-title">Nueva Línea de Vodkas Importados</h3>
+                                <span class="promo-link">Ver catálogo <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2: Farmacia -->
+                        <div class="promo-card promo-card-farmacia" onclick="window.location.href='catalogo.html?cat=farmacia'">
+                            <div class="promo-bg"></div>
+                            <div class="promo-overlay">
+                                <span class="promo-tag">Cuidado Familiar</span>
+                                <h3 class="promo-title">Descuentos Especiales en Farmacia</h3>
+                                <span class="promo-link">Ver promociones <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3: Víveres -->
+                        <div class="promo-card promo-card-viveres" onclick="window.location.href='catalogo.html?cat=viveres'">
+                            <div class="promo-bg"></div>
+                            <div class="promo-overlay">
+                                <span class="promo-tag">Ahorro por Volumen</span>
+                                <h3 class="promo-title">Víveres Básicos al Mayor</h3>
+                                <span class="promo-link">Consultar precios <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Vinos Premium -->
+                        <div class="promo-card promo-card-licores" style="filter: hue-rotate(50deg);" onclick="window.location.href='catalogo.html?cat=licores'">
+                            <div class="promo-bg" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.8) 30%, rgba(11,60,149,0.5)), url('assets/hero_liquor_aisle_1778537372727.png')"></div>
+                            <div class="promo-overlay">
+                                <span class="promo-tag">Vinos Premium</span>
+                                <h3 class="promo-title">15% de Descuento en Caja de Vinos</h3>
+                                <span class="promo-link">Ver Vinos <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5: Cuidado e Higiene -->
+                        <div class="promo-card promo-card-farmacia" style="filter: hue-rotate(180deg);" onclick="window.location.href='catalogo.html?cat=farmacia'">
+                            <div class="promo-bg" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.8) 30%, rgba(11,60,149,0.5)), url('assets/product_aspirin_1778537742787.png')"></div>
+                            <div class="promo-overlay">
+                                <span class="promo-tag">Higiene Diaria</span>
+                                <h3 class="promo-title">Cuidado Personal y Aseo al Detal</h3>
+                                <span class="promo-link">Ver Catálogo <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flecha Siguiente -->
+                <button class="carousel-nav-btn next-btn" id="promo-next-btn" title="Siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <!-- Contenedor de Indicadores (Dots) -->
+            <div class="carousel-dots-container" id="promo-carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- 4. SELECTOR DE MODALIDAD DE SERVICIO (HÍBRIDO) -->
+    <section class="modality-section">
+        <div class="container">
+            <h2 class="section-title">Elige Cómo Deseas Recibir Tu Orden</h2>
+            <div class="modality-grid">
+                <!-- Tarjeta Delivery -->
+                <div class="modality-card" data-mode="delivery" id="modality-delivery-card">
+                    <span class="modality-badge">Activo</span>
+                    <div class="modality-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3 class="modality-name">Modo Delivery</h3>
+                    <p class="modality-desc">Entregas rápidas y seguras directamente en la puerta de tu negocio u hogar en cualquier zona de la Isla de Margarita.</p>
+                    <button class="btn btn-primary" id="btn-select-delivery">Seleccionar Delivery</button>
+                </div>
+                
+                <!-- Tarjeta Pick-up -->
+                <div class="modality-card" data-mode="pickup" id="modality-pickup-card">
+                    <span class="modality-badge">Activo</span>
+                    <div class="modality-icon">
+                        <i class="fas fa-store-alt"></i>
+                    </div>
+                    <h3 class="modality-name">Modo Pick-up</h3>
+                    <p class="modality-desc">Retira tu pedido directamente en nuestro almacén principal en Porlamar sin cargos de envío y a la hora que prefieras.</p>
+                    <button class="btn btn-outline" id="btn-select-pickup">Retirar en Almacén</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN INSTITUCIONAL ('SOBRE NOSOTROS') -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <span class="about-subtitle">Confianza y Liderazgo</span>
+                    <h2 class="about-title">Más de 300 negocios confían en nosotros como su proveedor aliado en Nueva Esparta</h2>
+                    <p class="about-desc">En Surtimarket C.A. nos enorgullece abastecer a bodegones, supermercados, farmacias y hogares de la Isla de Margarita con un servicio rápido, transparente y con la mejor relación calidad-precio del estado.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">300+</div>
+                            <div class="stat-label">Comercios Aliados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">100%</div>
+                            <div class="stat-label">Garantía de Entrega</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-img-container">
+                    <img src="assets/insta_grocery_1778537971655.png" class="about-img" alt="Surtimarket Aliado Comercial">
+                    <div class="about-img-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN DE UBICACIÓN GEOGRÁFICA (MAPA CENTRAL) -->
+    <section class="location-section">
+        <div class="container">
+            <div class="location-container">
+                <!-- Mapa Central Estilizado -->
+                <div class="map-wrapper" id="location-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marker-alt map-placeholder-icon"></i>
+                        <h3 style="font-weight: 800; color: var(--primary-dark); margin-bottom: 0.5rem;">Surtimarket Margarita</h3>
+                        <p style="font-size: 0.9rem;">C.C. Margarita Plaza, Av. Santiago Mariño, Porlamar</p>
+                    </div>
+                </div>
+                
+                <!-- Datos Físicos y Horarios -->
+                <div class="location-info">
+                    <h3 class="info-title">Dirección y Horarios</h3>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <i class="fas fa-map-marked-alt info-item-icon"></i>
+                            <div class="info-item-text">
+                                <strong>Ubicación Física</strong>
+                                <p>Avenida Santiago Mariño, C.C. Margarita Plaza, Local P-4, Porlamar, Isla de Margarita, Estado Nueva Esparta.</p>
+                            </div>
+                        </li>
+                        
+                        <li class="info-item">
+                            <i class="fas fa-clock info-item-icon"></i>
+                            <div class="info-item-text">
+                                <strong>Horarios de Atención</strong>
+                                <p>Lunes a Sábado: 8:00 AM a 6:00 PM<br>Domingos: Cerrado</p>
+                            </div>
+                        </li>
+                        
+                        <li class="info-item">
+                            <i class="fas fa-phone-alt info-item-icon"></i>
+                            <div class="info-item-text">
+                                <strong>Contacto Directo</strong>
+                                <p>Teléfono: +58 (295) 416-8974<br>Email: contacto@surtimarket.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER (PIE DE PÁGINA) Y REDES -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Logo y Redes -->
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="footer-logo-circle" style="object-fit: cover;">
+                        <div class="brand-name" style="color: var(--text-light)">SURTI<span style="color: var(--accent)">MARKET</span></div>
+                    </a>
+                    <p class="footer-desc">Distribuidor líder de víveres, licores importados y farmacia en toda la región insular de Nueva Esparta, atendiendo a minoristas y familias.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/582954168974" target="_blank" class="social-icon-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Columna 2: Licores -->
+                <div>
+                    <h4 class="footer-col-title">Licores Premium</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=licores">Vodkas Especiales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Whisky Escocés</a></li>
+                        <li><a href="catalogo.html?cat=licores">Rones Nacionales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Cervezas Importadas</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3: Víveres -->
+                <div>
+                    <h4 class="footer-col-title">Víveres Básicos</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=viveres">Harinas de Maíz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Pastas y Arroz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Aceites Vegetales</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Enlatados y Salsas</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 4: Farmacia -->
+                <div>
+                    <h4 class="footer-col-title">Farmacia y Salud</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=farmacia">Analgésicos Comunes</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Suministros Médicos</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Alcohol Antiséptico</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Cuidado de Heridas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Pie Final con Términos y Condiciones -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surtimarket C.A. RIF: J-40987654-3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="nosotros-contacto.html#contacto">Soporte</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 8. BOTONES FLOTANTES FIJOS -->
+    <div class="floating-widgets floating-instagram">
+        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="floating-btn btn-ig" title="Ir a Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <div class="floating-widgets floating-whatsapp">
+        <a href="https://wa.me/582954168974" target="_blank" class="floating-btn btn-wa" title="Soporte por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Core App Logic -->
+    <script src="app.js"></script>
+    
+    <!-- Home Page Specific Interaction -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Inicializar estado del selector de modalidad en la página
+            updateModalityUIState();
+            
+            const deliveryCard = document.getElementById('modality-delivery-card');
+            const pickupCard = document.getElementById('modality-pickup-card');
+            const btnSelectDelivery = document.getElementById('btn-select-delivery');
+            const btnSelectPickup = document.getElementById('btn-select-pickup');
+            
+            function selectDelivery() {
+                setModality('delivery');
+                showFloatingAlert('Se ha seleccionado la modalidad: Modo Delivery 🚚');
+                if (btnSelectDelivery) btnSelectDelivery.textContent = 'Seleccionado';
+                if (btnSelectPickup) btnSelectPickup.textContent = 'Retirar en Almacén';
+            }
+            
+            function selectPickup() {
+                setModality('pickup');
+                showFloatingAlert('Se ha seleccionado la modalidad: Modo Pick-up 🏪');
+                if (btnSelectDelivery) btnSelectDelivery.textContent = 'Seleccionar Delivery';
+                if (btnSelectPickup) btnSelectPickup.textContent = 'Seleccionado';
+            }
+            
+            if (deliveryCard) deliveryCard.addEventListener('click', selectDelivery);
+            if (pickupCard) pickupCard.addEventListener('click', selectPickup);
+            if (btnSelectDelivery) btnSelectDelivery.addEventListener('click', (e) => { e.stopPropagation(); selectDelivery(); });
+            if (btnSelectPickup) btnSelectPickup.addEventListener('click', (e) => { e.stopPropagation(); selectPickup(); });
+            
+            // Mobile Menu Toggle logic
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            if (mobileBtn && navMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '90px';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.backgroundColor = 'var(--primary-dark)';
+                        navMenu.style.padding = '2rem';
+                        navMenu.style.gap = '1.5rem';
+                        navMenu.style.borderBottom = '3px solid var(--accent)';
+                    }
+                });
+            }
+            
+            // Inicializar texto de botones de modalidad según la carga del estado
+            const currentMode = getModality();
+            if (currentMode === 'delivery') {
+                if (btnSelectDelivery) btnSelectDelivery.textContent = 'Seleccionado';
+            } else {
+                if (btnSelectPickup) btnSelectPickup.textContent = 'Seleccionado';
+            }
+            
+            // --- CAROUSEL INTERACTIVO DE PROMO-BANNERS ---
+            const track = document.getElementById('promo-carousel-track');
+            const prevBtn = document.getElementById('promo-prev-btn');
+            const nextBtn = document.getElementById('promo-next-btn');
+            const dotsContainer = document.getElementById('promo-carousel-dots');
+            
+            if (track && prevBtn && nextBtn && dotsContainer) {
+                const cards = track.querySelectorAll('.promo-card');
+                const totalItems = cards.length;
+                let currentIndex = 0;
+                let itemsPerPage = getItemsPerPage();
+                
+                function getItemsPerPage() {
+                    const width = window.innerWidth;
+                    if (width > 1024) return 3; // 3 visible on desktop
+                    if (width > 768) return 2;  // 2 visible on tablet
+                    return 1;                   // 1 visible on mobile
+                }
+                
+                function initDots() {
+                    dotsContainer.innerHTML = '';
+                    const slidesCount = Math.max(1, totalItems - getItemsPerPage() + 1);
+                    for (let i = 0; i < slidesCount; i++) {
+                        const dot = document.createElement('button');
+                        dot.className = `carousel-dot ${i === currentIndex ? 'active' : ''}`;
+                        dot.title = `Ir a slide ${i + 1}`;
+                        dot.addEventListener('click', () => {
+                            goToSlide(i);
+                        });
+                        dotsContainer.appendChild(dot);
+                    }
+                }
+                
+                function updateCarousel() {
+                    itemsPerPage = getItemsPerPage();
+                    const maxIndex = Math.max(0, totalItems - itemsPerPage);
+                    if (currentIndex > maxIndex) currentIndex = maxIndex;
+                    
+                    const cardWidth = cards[0].offsetWidth;
+                    const gap = 24; // 1.5rem (24px) gap
+                    const offset = currentIndex * (cardWidth + gap);
+                    
+                    track.style.transform = `translateX(-${offset}px)`;
+                    
+                    // Actualizar dots activos
+                    const dots = dotsContainer.querySelectorAll('.carousel-dot');
+                    dots.forEach((dot, i) => {
+                        if (i === currentIndex) {
+                            dot.classList.add('active');
+                        } else {
+                            dot.classList.remove('active');
+                        }
+                    });
+                }
+                
+                function goToSlide(index) {
+                    currentIndex = index;
+                    updateCarousel();
+                }
+                
+                nextBtn.addEventListener('click', () => {
+                    const maxIndex = Math.max(0, totalItems - getItemsPerPage());
+                    if (currentIndex < maxIndex) {
+                        currentIndex++;
+                    } else {
+                        currentIndex = 0; // Vuelve al inicio de forma cíclica
+                    }
+                    updateCarousel();
+                });
+                
+                prevBtn.addEventListener('click', () => {
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                    } else {
+                        currentIndex = Math.max(0, totalItems - getItemsPerPage()); // Vuelve al final de forma cíclica
+                    }
+                    updateCarousel();
+                });
+                
+                window.addEventListener('resize', () => {
+                    initDots();
+                    updateCarousel();
+                });
+                
+                // Auto-play cíclico cada 5 segundos
+                let autoPlayTimer = setInterval(() => {
+                    const maxIndex = Math.max(0, totalItems - getItemsPerPage());
+                    if (currentIndex < maxIndex) {
+                        currentIndex++;
+                    } else {
+                        currentIndex = 0;
+                    }
+                    updateCarousel();
+                }, 5000);
+                
+                // Pausar auto-play al pasar el cursor (hover) por encima de la sección
+                const carouselSection = document.querySelector('.promos-section');
+                if (carouselSection) {
+                    carouselSection.addEventListener('mouseenter', () => {
+                        clearInterval(autoPlayTimer);
+                    });
+                    
+                    carouselSection.addEventListener('mouseleave', () => {
+                        autoPlayTimer = setInterval(() => {
+                            const maxIndex = Math.max(0, totalItems - getItemsPerPage());
+                            if (currentIndex < maxIndex) {
+                                currentIndex++;
+                            } else {
+                                currentIndex = 0;
+                            }
+                            updateCarousel();
+                        }, 5000);
+                    });
+                }
+                
+                // Inicializar
+                initDots();
+                // Esperar a que cargue la ventana para calcular anchos exactos de tarjeta
+                window.addEventListener('load', updateCarousel);
+                // Un disparo inmediato por si load ya ocurrió
+                setTimeout(updateCarousel, 200);
+            }
+        });
+    </script>
+</body>
+</html>

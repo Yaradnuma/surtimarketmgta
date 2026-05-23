@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket - Términos y Condiciones Comerciales</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Términos y condiciones comerciales de Surtimarket C.A. Políticas de entrega a domicilio, precios al mayor y verificación de pagos en la Isla de Margarita.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (CABECERA PRINCIPAL) -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logotipo Circular SM -->
+            <a href="index.html" class="logo-container">
+                <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="logo-circle" style="object-fit: cover;">
+                <div class="brand-name">SURTI<span>MARKET</span></div>
+            </a>
+            
+            <!-- Barra de Búsqueda Gigante -->
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" class="search-input" id="global-search" placeholder="¿Qué estás buscando hoy en la Isla?">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <!-- Menú de Navegación Limpio -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="catalogo.html" class="nav-link">Productos</a></li>
+                    <li><a href="nosotros-contacto.html" class="nav-link">Ubicación</a></li>
+                    <li><a href="nosotros-contacto.html#contacto" class="nav-link">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Iconos Interactivos -->
+            <div class="header-actions">
+                <button class="action-btn action-btn-profile" title="Perfil de Usuario">
+                    <i class="far fa-user-circle"></i>
+                </button>
+                <a href="carrito.html" class="action-btn" title="Carrito de Compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="floating-cart-counter">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" title="Menú de Navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. TITULO DE LA SECCION -->
+    <div class="catalog-header">
+        <div class="container">
+            <h1 class="catalog-title"><i class="fas fa-gavel" style="color: var(--accent);"></i> Términos y Condiciones</h1>
+            <p style="color: var(--text-light); font-weight: 500;">Regulaciones y políticas comerciales para compras al mayor y al detal</p>
+        </div>
+    </div>
+
+    <!-- 3. CONTENIDO LEGAL Y DE POLÍTICAS COMERCIALES -->
+    <section class="about-section" style="margin-top: 0; background-color: var(--bg-white);">
+        <div class="container" style="max-width: 900px;">
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+                
+                <div>
+                    <h2 style="color: var(--primary-dark); font-weight: 800; font-size: 1.8rem; margin-bottom: 0.8rem;">1. Ámbito de Aplicación</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7; font-size: 1.05rem;">Los presentes términos regulan las operaciones de compra, venta, despacho y distribución de víveres, licores y artículos farmacéuticos efectuadas a través de la plataforma web de **Surtimarket C.A. (RIF: J-40987654-3)**, con domicilio comercial en Porlamar, Isla de Margarita, Estado Nueva Esparta, Venezuela.</p>
+                </div>
+                
+                <div>
+                    <h2 style="color: var(--primary-dark); font-weight: 800; font-size: 1.8rem; margin-bottom: 0.8rem;">2. Estructura de Precios Doble (Detal vs. Mayor)</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7; font-size: 1.05rem; margin-bottom: 1rem;">Para fomentar e incentivar la compra corporativa y el abastecimiento comercial de Nueva Esparta, Surtimarket ofrece un doble bloque de tarifas expresado con total claridad en el catálogo de productos:</p>
+                    <ul style="list-style: none; padding-left: 1rem; display:flex; flex-direction:column; gap: 0.8rem;">
+                        <li style="color: var(--text-dark); font-weight: 600; border-left: 3px solid var(--accent); padding-left: 0.8rem;">
+                            <strong>Precio al Detal:</strong> Tarifa estándar aplicable a compras individuales menores al umbral mínimo fijado para cada producto.
+                        </li>
+                        <li style="color: var(--text-dark); font-weight: 600; border-left: 3px solid #10b981; padding-left: 0.8rem;">
+                            <strong>Precio al Mayor:</strong> Tarifa con descuento sustancial aplicada automáticamente en el carrito de compras una vez que el usuario alcanza o supera el número mínimo de unidades del mismo artículo (ej. Licores: a partir de 3 o 6 unidades; Víveres: a partir de 10 o 12 unidades).
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h2 style="color: var(--primary-dark); font-weight: 800; font-size: 1.8rem; margin-bottom: 0.8rem;">3. Métodos de Pago y Proceso de Confirmación</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7; font-size: 1.05rem; margin-bottom: 1rem;">El flujo de compras en nuestro sitio opera mediante un sistema híbrido de verificación humana vía WhatsApp:</p>
+                    <ol style="padding-left: 1.5rem; color: var(--text-muted); display:flex; flex-direction:column; gap:0.6rem;">
+                        <li>El cliente pre-selecciona sus productos y completa los datos fiscales de facturación.</li>
+                        <li>Realiza la transferencia, Pago Móvil o Zelle a las cuentas bancarias oficiales publicadas en la sección de pagos.</li>
+                        <li>Ingresa los datos bancarios, número de referencia y **carga la captura o fotografía del comprobante de pago** en el formulario web.</li>
+                        <li>Al confirmar la operación, el sitio compila los detalles en un texto estructurado y redirige al cliente a nuestra línea de soporte de WhatsApp, donde el cliente envía el mensaje y adjunta el comprobante para la aprobación de despacho por parte de un operador de Surtimarket en Margarita.</li>
+                    </ol>
+                </div>
+                
+                <div>
+                    <h2 style="color: var(--primary-dark); font-weight: 800; font-size: 1.8rem; margin-bottom: 0.8rem;">4. Despachos y Entregas (Isla de Margarita)</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7; font-size: 1.05rem; margin-bottom: 1rem;">Ofrecemos dos modalidades de entrega con condiciones específicas:</p>
+                    <ul style="list-style: none; padding-left: 1rem; display:flex; flex-direction:column; gap:0.8rem;">
+                        <li style="color: var(--text-dark);"><i class="fas fa-truck" style="color: var(--primary); margin-right: 0.5rem;"></i> <strong>Modo Delivery:</strong> Costo plano de **$3.50 USD** aplicable a despachos rápidos en toda la extensión de la Isla de Margarita. Los despachos se programan en un lapso estimado de 12 a 24 horas después de verificarse el pago.</li>
+                        <li style="color: var(--text-dark);"><i class="fas fa-store" style="color: var(--primary); margin-right: 0.5rem;"></i> <strong>Modo Pick-up:</strong> Retiro directo sin costo de envío en nuestro almacén físico en Porlamar (Avenida Santiago Mariño, C.C. Margarita Plaza, Local P-4), en los horarios de atención especificados.</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h2 style="color: var(--primary-dark); font-weight: 800; font-size: 1.8rem; margin-bottom: 0.8rem;">5. Políticas sobre Expendio de Licores</h2>
+                    <p style="color: var(--text-muted); line-height: 1.7; font-size: 1.05rem;">En cumplimiento estricto con las leyes venezolanas de control de alcohol y especies gravadas, queda terminantemente prohibida la venta y distribución de licores a menores de 18 años. Al procesar su compra, el cliente declara bajo juramento cumplir con la mayoría de edad legal, obligándose a presentar su Cédula de Identidad original al transportista o al personal de almacén en el momento de la entrega física del producto.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER (PIE DE PÁGINA) Y REDES -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="footer-logo-circle" style="object-fit: cover;">
+                        <div class="brand-name" style="color: var(--text-light)">SURTI<span style="color: var(--accent)">MARKET</span></div>
+                    </a>
+                    <p class="footer-desc">Distribuidor líder de víveres, licores importados y farmacia en toda la región insular de Nueva Esparta, atendiendo a minoristas y familias.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/582954168974" target="_blank" class="social-icon-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Licores Premium</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=licores">Vodkas Especiales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Whisky Escocés</a></li>
+                        <li><a href="catalogo.html?cat=licores">Rones Nacionales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Cervezas Importadas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Víveres Básicos</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=viveres">Harinas de Maíz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Pastas y Arroz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Aceites Vegetales</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Enlatados y Salsas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Farmacia y Salud</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=farmacia">Analgésicos Comunes</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Suministros Médicos</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Alcohol Antiséptico</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Cuidado de Heridas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surtimarket C.A. RIF: J-40987654-3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="nosotros-contacto.html#contacto">Soporte</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 5. BOTONES FLOTANTES FIJOS -->
+    <div class="floating-widgets floating-instagram">
+        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="floating-btn btn-ig" title="Ir a Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <div class="floating-widgets floating-whatsapp">
+        <a href="https://wa.me/582954168974" target="_blank" class="floating-btn btn-wa" title="Soporte por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Central Script -->
+    <script src="app.js"></script>
+
+    <!-- Page Specific Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            if (mobileBtn && navMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '90px';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.backgroundColor = 'var(--primary-dark)';
+                        navMenu.style.padding = '2rem';
+                        navMenu.style.gap = '1.5rem';
+                        navMenu.style.borderBottom = '3px solid var(--accent)';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimarket - Sobre Nosotros y Contáctanos</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Conoce a Surtimarket C.A., distribuidor líder de víveres, licores y farmacia en la Isla de Margarita. Contáctanos para cotizaciones al mayor o consultas comerciales.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (CABECERA PRINCIPAL) -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logotipo Circular SM -->
+            <a href="index.html" class="logo-container">
+                <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="logo-circle" style="object-fit: cover;">
+                <div class="brand-name">SURTI<span>MARKET</span></div>
+            </a>
+            
+            <!-- Barra de Búsqueda Gigante -->
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" class="search-input" id="global-search" placeholder="¿Qué estás buscando hoy en la Isla?">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <!-- Menú de Navegación Limpio -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="catalogo.html" class="nav-link">Productos</a></li>
+                    <li><a href="nosotros-contacto.html" class="nav-link active">Ubicación</a></li>
+                    <li><a href="nosotros-contacto.html#contacto" class="nav-link">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Iconos Interactivos -->
+            <div class="header-actions">
+                <button class="action-btn action-btn-profile" title="Perfil de Usuario">
+                    <i class="far fa-user-circle"></i>
+                </button>
+                <a href="carrito.html" class="action-btn" title="Carrito de Compras">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="floating-cart-counter">0</span>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" title="Menú de Navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. TITULO DE LA SECCION -->
+    <div class="catalog-header">
+        <div class="container">
+            <h1 class="catalog-title"><i class="fas fa-info-circle" style="color: var(--accent);"></i> Sobre Nosotros y Contacto</h1>
+            <p style="color: var(--text-light); font-weight: 500;">Conoce a tu proveedor aliado en Nueva Esparta y comunícate con nuestro equipo comercial</p>
+        </div>
+    </div>
+
+    <!-- 3. SECCIÓN INSTITUCIONAL (SOBRE NOSOTROS) -->
+    <section class="about-section" style="margin-top: 0; background-color: var(--bg-main); box-shadow: none;">
+        <div class="container">
+            <div class="about-grid" style="grid-template-columns: 1.2fr 1fr;">
+                <div>
+                    <span class="about-subtitle">Nuestra Distribuidora</span>
+                    <h2 class="about-title" style="font-size: 2.4rem;">Más de 300 negocios confían en nosotros como su proveedor aliado en Nueva Esparta</h2>
+                    <p class="about-desc" style="font-size: 1rem; line-height: 1.7; margin-bottom: 1.5rem;">Surtimarket C.A. nació en la Isla de Margarita con el firme compromiso de revolucionar el abastecimiento de víveres esenciales, licores nacionales e importados de primera línea y suministros de farmacia.</p>
+                    <p class="about-desc" style="font-size: 1rem; line-height: 1.7; margin-bottom: 2rem;">Combinamos una robusta cadena logística, alianzas directas con fabricantes internacionales y un sistema dinámico de doble precios (al mayor y al detal) para garantizar que tanto los comercios locales como los hogares de Nueva Esparta obtengan un ahorro real en cada orden, con entregas en tiempo récord.</p>
+                    
+                    <div class="about-stats" style="grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+                        <div class="stat-item">
+                            <div class="stat-num" style="font-size: 2rem;">300+</div>
+                            <div class="stat-label" style="font-size: 0.85rem;">Negocios Atendidos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" style="font-size: 2rem;">12h</div>
+                            <div class="stat-label" style="font-size: 0.85rem;">Entrega Promedio</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" style="font-size: 2rem;">100%</div>
+                            <div class="stat-label" style="font-size: 0.85rem;">Calidad Garantizada</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-img-container" style="height: 420px;">
+                    <img src="assets/insta_grocery_1778537971655.png" class="about-img" alt="Distribución y Almacén Surtimarket">
+                    <div class="about-img-overlay"></div>
+                    <div style="position: absolute; bottom: 25px; left: 25px; right: 25px; color: var(--text-light); z-index: 10;">
+                        <h4 style="font-weight: 800; font-size: 1.2rem; color: var(--accent); margin-bottom: 0.3rem;">Logística y Distribución</h4>
+                        <p style="font-size: 0.85rem; color: rgba(255,255,255,0.85);">Flota propia de camiones y camionetas climatizadas para resguardar la cadena de frío de tus víveres y licores en toda Margarita.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN COMBINADA DE CONTACTO Y UBICACIÓN -->
+    <section class="location-section" id="contacto">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Columna Izquierda: Formulario de Contacto Interactivo -->
+                <div class="payment-instructions" style="background-color: var(--bg-white);">
+                    <h3 class="cart-title"><i class="fas fa-paper-plane text-gradient"></i> Envíanos un Mensaje</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">¿Deseas una cotización especial para tu comercio o tienes alguna pregunta comercial? Rellena el formulario y te responderemos de inmediato.</p>
+                    
+                    <form class="checkout-form" id="contact-form-element" onsubmit="handleContactSubmit(event)">
+                        <!-- Nombre Completo -->
+                        <div class="form-group">
+                            <label for="contact-name">Nombre y Apellido *</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="Ej. Carlos Mendoza" required>
+                        </div>
+                        
+                        <!-- Correo -->
+                        <div class="form-group">
+                            <label for="contact-email">Correo Electrónico *</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="Ej. carlos@tuempresa.com" required>
+                        </div>
+                        
+                        <!-- Teléfono -->
+                        <div class="form-group">
+                            <label for="contact-phone">Teléfono de Contacto</label>
+                            <input type="tel" id="contact-phone" class="form-control" placeholder="Ej. 0424-9876543">
+                        </div>
+                        
+                        <!-- Mensaje -->
+                        <div class="form-group">
+                            <label for="contact-msg">Mensaje o Consulta *</label>
+                            <textarea id="contact-msg" class="form-control" rows="5" placeholder="Describe brevemente tus requerimientos o dudas comerciales..." required></textarea>
+                        </div>
+                        
+                        <!-- Botón Enviar con Animación -->
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 1rem;">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje de Consulta
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Columna Derecha: Mapa y Dirección Detallada -->
+                <div class="payment-instructions" style="background-color: var(--bg-white); display: flex; flex-direction: column;">
+                    <h3 class="cart-title"><i class="fas fa-map-marked-alt text-gradient"></i> Ubicación y Oficinas</h3>
+                    
+                    <!-- Dirección física y horarios -->
+                    <ul class="info-list" style="margin-bottom: 2rem;">
+                        <li class="info-item">
+                            <i class="fas fa-map-marker-alt info-item-icon" style="font-size: 1.4rem;"></i>
+                            <div class="info-item-text">
+                                <strong>Sede Principal / Almacén</strong>
+                                <p>C.C. Margarita Plaza, Avenida Santiago Mariño, Local P-4, Porlamar, Isla de Margarita, Estado Nueva Esparta, Venezuela.</p>
+                            </div>
+                        </li>
+                        <li class="info-item">
+                            <i class="fas fa-clock info-item-icon" style="font-size: 1.4rem;"></i>
+                            <div class="info-item-text">
+                                <strong>Horario de Operaciones Logísticas</strong>
+                                <p>Lunes a Sábado: 8:00 AM a 6:00 PM<br>(Entregas de Delivery activas de 9:00 AM a 5:00 PM)</p>
+                            </div>
+                        </li>
+                        <li class="info-item">
+                            <i class="fas fa-phone-alt info-item-icon" style="font-size: 1.4rem;"></i>
+                            <div class="info-item-text">
+                                <strong>Líneas Telefónicas</strong>
+                                <p>Administración: +58 (295) 416-8974<br>Soporte WhatsApp: +58 (414) 123-4567</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <!-- Contenedor del Mapa Detallado -->
+                    <div class="map-wrapper" style="flex: 1; border-radius: var(--radius-md); border: 2px solid var(--border-color); overflow: hidden; min-height: 250px;">
+                        <div class="map-placeholder" style="padding: 1.5rem;">
+                            <i class="fas fa-map-marker-alt map-placeholder-icon" style="font-size: 3rem;"></i>
+                            <h4 style="font-weight: 800; color: var(--primary-dark); margin-bottom: 0.3rem;">Surtimarket Almacén Margarita</h4>
+                            <p style="font-size: 0.85rem; text-align: center; max-width: 250px;">Av. Santiago Mariño, C.C. Margarita Plaza, Porlamar.</p>
+                            <span style="font-size: 0.75rem; color: var(--primary-light); font-weight:700; margin-top: 1rem; text-decoration: underline; cursor:pointer;" onclick="window.open('https://maps.google.com', '_blank')">Abrir en Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER (PIE DE PÁGINA) Y REDES -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/Logo.jpg" alt="Logo Surtimarket" class="footer-logo-circle" style="object-fit: cover;">
+                        <div class="brand-name" style="color: var(--text-light)">SURTI<span style="color: var(--accent)">MARKET</span></div>
+                    </a>
+                    <p class="footer-desc">Distribuidor líder de víveres, licores importados y farmacia en toda la región insular de Nueva Esparta, atendiendo a minoristas y familias.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/582954168974" target="_blank" class="social-icon-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Licores Premium</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=licores">Vodkas Especiales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Whisky Escocés</a></li>
+                        <li><a href="catalogo.html?cat=licores">Rones Nacionales</a></li>
+                        <li><a href="catalogo.html?cat=licores">Cervezas Importadas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Víveres Básicos</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=viveres">Harinas de Maíz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Pastas y Arroz</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Aceites Vegetales</a></li>
+                        <li><a href="catalogo.html?cat=viveres">Enlatados y Salsas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Farmacia y Salud</h4>
+                    <ul class="footer-links">
+                        <li><a href="catalogo.html?cat=farmacia">Analgésicos Comunes</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Suministros Médicos</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Alcohol Antiséptico</a></li>
+                        <li><a href="catalogo.html?cat=farmacia">Cuidado de Heridas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Surtimarket C.A. RIF: J-40987654-3. Todos los derechos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="nosotros-contacto.html#contacto">Soporte</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 6. BOTONES FLOTANTES FIJOS -->
+    <div class="floating-widgets floating-instagram">
+        <a href="https://www.instagram.com/surtimarketmgta/" target="_blank" class="floating-btn btn-ig" title="Ir a Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <div class="floating-widgets floating-whatsapp">
+        <a href="https://wa.me/582954168974" target="_blank" class="floating-btn btn-wa" title="Soporte por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Central Logic Links -->
+    <script src="app.js"></script>
+
+    <!-- Page Specific Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const navMenu = document.querySelector('.nav-menu');
+            if (mobileBtn && navMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    if (navMenu.style.display === 'flex') {
+                        navMenu.style.display = 'none';
+                    } else {
+                        navMenu.style.display = 'flex';
+                        navMenu.style.flexDirection = 'column';
+                        navMenu.style.position = 'absolute';
+                        navMenu.style.top = '90px';
+                        navMenu.style.left = '0';
+                        navMenu.style.width = '100%';
+                        navMenu.style.backgroundColor = 'var(--primary-dark)';
+                        navMenu.style.padding = '2rem';
+                        navMenu.style.gap = '1.5rem';
+                        navMenu.style.borderBottom = '3px solid var(--accent)';
+                    }
+                });
+            }
+        });
+
+        // Manejar el envío de formulario de contacto
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const msg = document.getElementById('contact-msg').value.trim();
+            
+            if (name && email && msg) {
+                // Notificar éxito con una alerta premium flotante
+                showFloatingAlert('¡Tu consulta ha sido enviada con éxito! Te responderemos muy pronto. ✉️');
+                
+                // Limpiar campos del formulario
+                document.getElementById('contact-form-element').reset();
+            }
+        }
+    </script>
+</body>
+</html>
